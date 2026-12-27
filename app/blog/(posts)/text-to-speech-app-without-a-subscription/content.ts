@@ -25,7 +25,7 @@ export const FAQS: Faq[] = [
   },
   {
     "q": "Are the advertised prices the same worldwide?",
-    "a": "No. The US prices checked on 28 September 2026 were $7.99 monthly, $49.99 yearly and $199.99 lifetime. Check the App Store purchase sheet for your storefront and any introductory terms."
+    "a": "No. The US prices as of 29 December 2026 are $3.99 monthly, $24.99 yearly and $99.99 lifetime. Check the App Store purchase sheet for your storefront and any introductory terms."
   },
   {
     "q": "Do I need Premium for notes and highlights?",

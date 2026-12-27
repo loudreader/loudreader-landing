@@ -28,7 +28,7 @@ export default function TermsPage() {
             Terms of Use
           </h1>
           <p className="text-gray-600">
-            Last updated: February 2026
+            Last updated: 29 December 2026
           </p>
         </div>
       </motion.section>
@@ -63,9 +63,9 @@ export default function TermsPage() {
                 LoudReader offers premium features through auto-renewable subscriptions, or as a one-time Lifetime purchase:
               </p>
               <ul className="list-disc pl-6 space-y-2 mb-4">
-                <li><strong>Monthly Subscription:</strong> $7.99 USD per month</li>
-                <li><strong>Annual Subscription:</strong> $49.99 USD per year</li>
-                <li><strong>Lifetime:</strong> $199.99 USD, one-time — a non-consumable purchase that unlocks Premium permanently and does not renew</li>
+                <li><strong>Monthly Subscription:</strong> $3.99 USD per month</li>
+                <li><strong>Annual Subscription:</strong> $24.99 USD per year</li>
+                <li><strong>Lifetime:</strong> $99.99 USD, one-time — a non-consumable purchase that unlocks Premium permanently and does not renew</li>
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">Free Trial</h3>

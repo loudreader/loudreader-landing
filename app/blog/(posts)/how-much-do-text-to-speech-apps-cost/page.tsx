@@ -54,7 +54,7 @@ export default function HowMuchDoTextToSpeechAppsCostArticle() {
 
       <QuestionSection question="What do paid reader plans cost?">
         <ComparisonTable
-          caption="Selected US-dollar reader prices checked 28 September 2026; these are examples, not every available offer"
+          caption="Selected US-dollar reader prices checked 28 September 2026, LoudReader prices as of 29 December 2026; these are examples, not every available offer"
           columns={["Monthly billing", "Annual billing", "What to check"]}
           highlightColumn={-1}
           rows={[
@@ -79,8 +79,8 @@ export default function HowMuchDoTextToSpeechAppsCostArticle() {
         <p>
           Multiply a monthly subscription by the number of months you expect
           to use it, then compare that with the upfront annual charge.
-          LoudReader&apos;s current US monthly price totals $95.88 over twelve
-          months, versus $49.99 for an annual plan. The annual plan costs less
+          LoudReader&apos;s current US monthly price totals $47.88 over twelve
+          months, versus $24.99 for an annual plan. The annual plan costs less
           for that full year, but a single month costs less if that is all you need.
         </p>
         <p>

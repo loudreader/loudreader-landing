@@ -39,19 +39,19 @@ const softwareApplicationJsonLd = {
     {
       "@type": "Offer",
       name: "Premium (monthly)",
-      price: "7.99",
+      price: "3.99",
       priceCurrency: "USD",
     },
     {
       "@type": "Offer",
       name: "Premium (yearly)",
-      price: "49.99",
+      price: "24.99",
       priceCurrency: "USD",
     },
     {
       "@type": "Offer",
       name: "Premium (lifetime)",
-      price: "199.99",
+      price: "99.99",
       priceCurrency: "USD",
     },
   ],
