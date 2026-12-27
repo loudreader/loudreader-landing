@@ -178,7 +178,7 @@ export default function LoudReaderVsSpeechifyPage() {
             desired voice and book before travel.
           </li>
           <li>
-            <strong>You dislike subscriptions.</strong> $199.99 once, yours
+            <strong>You dislike subscriptions.</strong> $99.99 once, yours
             for life, or a free tier you can genuinely live on.
           </li>
           <li>

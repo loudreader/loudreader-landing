@@ -27,11 +27,11 @@ export default function Article() {
         <p>The lifetime option is a one-time Premium purchase. It is not ownership of the app&apos;s source code, a promise about future hardware support, or a purchase of the ebooks you import. The separate <a href="https://loudkit.loudreader.io/" className="text-loudBlue hover:underline">Loudkit framework</a> is open-source developer software; it is a different product.</p>
       </QuestionSection>
       <QuestionSection question="How much does it cost?">
-        <p>At the US storefront prices checked on 28 September 2026, Premium is {PRICING.premiumMonthly}, {PRICING.premiumYearly}, or {PRICING.premiumLifetime}. Prices and available offers vary by storefront. The purchase sheet in the app gives the current price and terms for your account.</p>
+        <p>At the US storefront prices as of 29 December 2026, Premium is {PRICING.premiumMonthly}, {PRICING.premiumYearly}, or {PRICING.premiumLifetime}. Prices and available offers vary by storefront. The purchase sheet in the app gives the current price and terms for your account.</p>
         <p>A subscription introductory offer, where available, is separate from the eight-hour voice allowance. Read what renews, when it renews and at what price. No LoudReader account is required, but App Store purchases use your Apple Account.</p>
       </QuestionSection>
       <QuestionSection question="When is a one-time purchase better value?">
-        <p>Use the billing option you would otherwise choose as the comparison. At those US prices, $199.99 is a little more than 25 payments of $7.99, or about four payments of $49.99. That arithmetic describes payments avoided; it does not predict how long you will use an app.</p>
+        <p>Use the billing option you would otherwise choose as the comparison. At those US prices, $99.99 is a little more than 25 payments of $3.99, or about four payments of $24.99. That arithmetic describes payments avoided; it does not predict how long you will use an app.</p>
         <p>If the free voice selection already suits you, the cost of staying free is zero. If you are unsure about the Premium voices, file import or Mac compatibility, try those first. Paying once only helps when the product remains useful to you.</p>
       </QuestionSection>
       <QuestionSection question="What should I check in any no-subscription app?">

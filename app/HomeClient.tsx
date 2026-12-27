@@ -536,9 +536,9 @@ export default function Home() {
                   <span className="text-[11px] font-medium text-loudBlue bg-loudBlue/10 px-2.5 py-1 rounded-full">Recommended</span>
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-1">Premium</h3>
-                <p className="text-2xl font-bold text-gray-900 mt-2 mb-1">$7.99<span className="text-sm font-normal text-gray-400">/month</span></p>
+                <p className="text-2xl font-bold text-gray-900 mt-2 mb-1">$3.99<span className="text-sm font-normal text-gray-400">/month</span></p>
                 <p className="text-sm text-gray-400 mb-1">One-month introductory offer for eligible subscribers.</p>
-                <p className="text-[13px] text-gray-400 mb-6">or $49.99/year &middot; $199.99 lifetime. US prices; storefronts may differ.</p>
+                <p className="text-[13px] text-gray-400 mb-6">or $24.99/year &middot; $99.99 lifetime. US prices; storefronts may differ.</p>
                 <ul className="space-y-3 text-[15px] text-gray-500">
                   <li className="flex items-start gap-3"><span className="text-loudBlue mt-0.5">&#10003;</span><span>Every available studio narrator, across 10 languages</span></li>
                   <li className="flex items-start gap-3"><span className="text-loudBlue mt-0.5">&#10003;</span><span>On-device voice cloning without the trial creation limit</span></li>

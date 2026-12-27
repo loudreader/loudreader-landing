@@ -167,7 +167,7 @@ export default function InviteView({ inviteRef }: { inviteRef: string }) {
         </div>
 
         <p className="mt-10 text-[12px] text-gray-400">
-          New subscribers get 2 weeks free, then $7.99/month. Cancel anytime.
+          New subscribers get 2 weeks free, then $3.99/month. Cancel anytime.
         </p>
         <div className="mt-3 flex items-center gap-5 text-[12px] text-gray-400">
           <a href="/terms" className="hover:text-gray-900 transition-colors">Terms</a>

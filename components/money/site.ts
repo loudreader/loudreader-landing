@@ -58,9 +58,9 @@ export const FREE_TIER = {
 // Notes, highlights, normal offline listening and the share extension are free.
 export const PRICING = {
   free: `Free book listening. ${FREE_TIER.full}`,
-  premiumMonthly: "US$7.99/month",
-  premiumYearly: "US$49.99/year",
-  premiumLifetime: "US$199.99 one-time (lifetime)",
+  premiumMonthly: "US$3.99/month",
+  premiumYearly: "US$24.99/year",
+  premiumLifetime: "US$99.99 one-time (lifetime)",
   premiumFeatures:
     "every available narrator, continued voice cloning, playback speed (0.3x to 3.0x), sleep timer, ambient soundscapes, unlimited article saving and uncapped batch imports",
 } as const;

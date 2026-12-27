@@ -41,7 +41,7 @@ export const FACTS_CHECKED_NOTE =
 
 export const PAGE_TITLE = "Voice Dream Reader Alternative: Modern & Offline";
 export const PAGE_DESCRIPTION =
-  "LoudReader narrates DRM-free EPUBs and PDFs offline. Compare its free book listening and US$49.99/year Premium plan with Voice Dream Reader.";
+  "LoudReader narrates DRM-free EPUBs and PDFs offline. Compare its free book listening and US$24.99/year Premium plan with Voice Dream Reader.";
 
 export const H1 = "A Voice Dream Reader alternative with modern offline voices";
 
